@@ -1,0 +1,6 @@
+// _variables.scss
+$primary: #2563EB;
+
+// main.scss
+@use "variables" as v;
+.btn { background: v.$primary; }
