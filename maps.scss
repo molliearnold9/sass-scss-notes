@@ -1,0 +1,2 @@
+$colors: (primary: #2563EB, danger: #DC2626);
+.btn-primary { color: map-get($colors, primary); }
