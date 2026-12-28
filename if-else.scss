@@ -1,0 +1,4 @@
+@mixin theme($mode) {
+  @if $mode == dark { background: #111; color: #fff; }
+  @else { background: #fff; color: #111; }
+}
